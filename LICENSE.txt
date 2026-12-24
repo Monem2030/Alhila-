@@ -1,0 +1,13 @@
+Copyright (c) 2026. All rights reserved.
+جميع الحقوق محفوظة © 2026
+
+No part of this application (code, design, texts, images) may be copied,
+modified, redistributed or reused without the owner's written permission.
+You may view and use the application for personal, non-commercial purposes only.
+
+لا يجوز نسخ هذا التطبيق (الشيفرة أو التصميم أو النصوص أو الصور) أو تعديله
+أو إعادة نشره أو استخدامه دون إذن خطي من المالك.
+يُسمح بعرضه واستخدامه للأغراض الشخصية غير التجارية فقط.
+
+Third-party libraries (astronomy-engine, Leaflet, i18next, adhan, tz-lookup)
+remain under their own licenses.
